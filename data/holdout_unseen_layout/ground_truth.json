@@ -1,0 +1,572 @@
+[
+  {
+    "file": "holdout_001.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-081",
+    "invoice_date": "2026-06-19",
+    "due_date": "2026-07-19",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Bluewren Tutoring Ltd",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Large-format poster printing",
+        "quantity": 19.0,
+        "unit_price": 19.28,
+        "amount": 366.32
+      },
+      {
+        "description": "Mounting and lamination",
+        "quantity": 17.0,
+        "unit_price": 32.51,
+        "amount": 552.67
+      },
+      {
+        "description": "Vinyl banner, 3m",
+        "quantity": 3.0,
+        "unit_price": 120.36,
+        "amount": 361.08
+      },
+      {
+        "description": "Proof copies",
+        "quantity": 3.0,
+        "unit_price": 5.2,
+        "amount": 15.6
+      },
+      {
+        "description": "Design consultation",
+        "quantity": 18.0,
+        "unit_price": 86.98,
+        "amount": 1565.64
+      }
+    ],
+    "subtotal": 2861.31,
+    "tax_rate": 10.0,
+    "tax": 286.13,
+    "total": 3147.44,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Invoice Date:",
+        "billto": "Bill To:",
+        "client": "BILLED TO"
+      }
+    }
+  },
+  {
+    "file": "holdout_002.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-082",
+    "invoice_date": "2026-10-31",
+    "due_date": "2026-12-15",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Pinecrest Dental Group",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Design consultation",
+        "quantity": 18.0,
+        "unit_price": 104.34,
+        "amount": 1878.12
+      },
+      {
+        "description": "Large-format poster printing",
+        "quantity": 10.0,
+        "unit_price": 27.22,
+        "amount": 272.2
+      }
+    ],
+    "subtotal": 2150.32,
+    "tax_rate": 10.0,
+    "tax": 215.03,
+    "total": 2365.35,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Invoice Date:",
+        "billto": "Invoice To:",
+        "client": "BILLED TO"
+      }
+    }
+  },
+  {
+    "file": "holdout_003.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-083",
+    "invoice_date": "2026-10-29",
+    "due_date": "2026-11-28",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Bluewren Tutoring Ltd",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Large-format poster printing",
+        "quantity": 20.0,
+        "unit_price": 22.53,
+        "amount": 450.6
+      },
+      {
+        "description": "Mounting and lamination",
+        "quantity": 22.0,
+        "unit_price": 43.61,
+        "amount": 959.42
+      },
+      {
+        "description": "Vinyl banner, 3m",
+        "quantity": 11.0,
+        "unit_price": 122.59,
+        "amount": 1348.49
+      },
+      {
+        "description": "Proof copies",
+        "quantity": 15.0,
+        "unit_price": 5.81,
+        "amount": 87.15
+      }
+    ],
+    "subtotal": 2845.66,
+    "tax_rate": 10.0,
+    "tax": 284.57,
+    "total": 3130.23,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Invoice No:",
+        "date": "Invoice Date:",
+        "billto": "Bill To:",
+        "client": "BILLED TO"
+      }
+    }
+  },
+  {
+    "file": "holdout_004.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-084",
+    "invoice_date": "2026-06-07",
+    "due_date": "2026-07-22",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Harborlight Yoga",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Proof copies",
+        "quantity": 4.0,
+        "unit_price": 6.56,
+        "amount": 26.24
+      },
+      {
+        "description": "Vinyl banner, 3m",
+        "quantity": 6.0,
+        "unit_price": 143.0,
+        "amount": 858.0
+      },
+      {
+        "description": "Mounting and lamination",
+        "quantity": 5.0,
+        "unit_price": 57.66,
+        "amount": 288.3
+      },
+      {
+        "description": "Large-format poster printing",
+        "quantity": 14.0,
+        "unit_price": 18.86,
+        "amount": 264.04
+      }
+    ],
+    "subtotal": 1436.58,
+    "tax_rate": 10.0,
+    "tax": 143.66,
+    "total": 1580.24,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Invoice Date:",
+        "billto": "Invoice To:",
+        "client": "CLIENT"
+      }
+    }
+  },
+  {
+    "file": "holdout_005.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-085",
+    "invoice_date": "2026-09-16",
+    "due_date": "2026-10-31",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Tessaly Bakery",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Large-format poster printing",
+        "quantity": 16.0,
+        "unit_price": 33.33,
+        "amount": 533.28
+      },
+      {
+        "description": "Vinyl banner, 3m",
+        "quantity": 3.0,
+        "unit_price": 94.25,
+        "amount": 282.75
+      }
+    ],
+    "subtotal": 816.03,
+    "tax_rate": 10.0,
+    "tax": 81.6,
+    "total": 897.63,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Date of Issue:",
+        "billto": "Invoice To:",
+        "client": "CLIENT"
+      }
+    }
+  },
+  {
+    "file": "holdout_006.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-086",
+    "invoice_date": "2026-07-01",
+    "due_date": "2026-07-15",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Tessaly Bakery",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Vinyl banner, 3m",
+        "quantity": 2.0,
+        "unit_price": 105.27,
+        "amount": 210.54
+      },
+      {
+        "description": "Design consultation",
+        "quantity": 10.0,
+        "unit_price": 75.17,
+        "amount": 751.7
+      },
+      {
+        "description": "Mounting and lamination",
+        "quantity": 8.0,
+        "unit_price": 38.93,
+        "amount": 311.44
+      },
+      {
+        "description": "Large-format poster printing",
+        "quantity": 16.0,
+        "unit_price": 19.77,
+        "amount": 316.32
+      },
+      {
+        "description": "Proof copies",
+        "quantity": 15.0,
+        "unit_price": 6.01,
+        "amount": 90.15
+      }
+    ],
+    "subtotal": 1680.15,
+    "tax_rate": 10.0,
+    "tax": 168.01,
+    "total": 1848.16,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Invoice #:",
+        "date": "Invoice Date:",
+        "billto": "Invoice To:",
+        "client": "CLIENT"
+      }
+    }
+  },
+  {
+    "file": "holdout_007.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-087",
+    "invoice_date": "2026-07-07",
+    "due_date": "2026-08-21",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Oakhaven Property Mgmt",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Design consultation",
+        "quantity": 5.0,
+        "unit_price": 79.28,
+        "amount": 396.4
+      },
+      {
+        "description": "Large-format poster printing",
+        "quantity": 8.0,
+        "unit_price": 18.27,
+        "amount": 146.16
+      },
+      {
+        "description": "Proof copies",
+        "quantity": 19.0,
+        "unit_price": 4.91,
+        "amount": 93.29
+      }
+    ],
+    "subtotal": 635.85,
+    "tax_rate": 10.0,
+    "tax": 63.59,
+    "total": 699.44,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Invoice #:",
+        "date": "Invoice Date:",
+        "billto": "Bill To:",
+        "client": "CLIENT"
+      }
+    }
+  },
+  {
+    "file": "holdout_008.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-088",
+    "invoice_date": "2026-07-13",
+    "due_date": "2026-08-12",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Pinecrest Dental Group",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Mounting and lamination",
+        "quantity": 22.0,
+        "unit_price": 52.93,
+        "amount": 1164.46
+      },
+      {
+        "description": "Large-format poster printing",
+        "quantity": 13.0,
+        "unit_price": 26.76,
+        "amount": 347.88
+      },
+      {
+        "description": "Design consultation",
+        "quantity": 13.0,
+        "unit_price": 74.14,
+        "amount": 963.82
+      }
+    ],
+    "subtotal": 2476.16,
+    "tax_rate": 10.0,
+    "tax": 247.62,
+    "total": 2723.78,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Date of Issue:",
+        "billto": "Bill To:",
+        "client": "BILLED TO"
+      }
+    }
+  },
+  {
+    "file": "holdout_009.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-089",
+    "invoice_date": "2026-04-21",
+    "due_date": "2026-06-05",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Bluewren Tutoring Ltd",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Large-format poster printing",
+        "quantity": 2.0,
+        "unit_price": 20.25,
+        "amount": 40.5
+      },
+      {
+        "description": "Vinyl banner, 3m",
+        "quantity": 19.0,
+        "unit_price": 100.59,
+        "amount": 1911.21
+      },
+      {
+        "description": "Proof copies",
+        "quantity": 4.0,
+        "unit_price": 8.74,
+        "amount": 34.96
+      }
+    ],
+    "subtotal": 1986.67,
+    "tax_rate": 10.0,
+    "tax": 198.67,
+    "total": 2185.34,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Invoice Date:",
+        "billto": "Bill To:",
+        "client": "BILLED TO"
+      }
+    }
+  },
+  {
+    "file": "holdout_010.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-090",
+    "invoice_date": "2026-07-16",
+    "due_date": "2026-08-15",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Oakhaven Property Mgmt",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Vinyl banner, 3m",
+        "quantity": 4.0,
+        "unit_price": 149.43,
+        "amount": 597.72
+      },
+      {
+        "description": "Mounting and lamination",
+        "quantity": 15.0,
+        "unit_price": 41.81,
+        "amount": 627.15
+      },
+      {
+        "description": "Design consultation",
+        "quantity": 10.0,
+        "unit_price": 73.44,
+        "amount": 734.4
+      },
+      {
+        "description": "Large-format poster printing",
+        "quantity": 4.0,
+        "unit_price": 34.49,
+        "amount": 137.96
+      }
+    ],
+    "subtotal": 2097.23,
+    "tax_rate": 10.0,
+    "tax": 209.72,
+    "total": 2306.95,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Date of Issue:",
+        "billto": "Invoice To:",
+        "client": "BILLED TO"
+      }
+    }
+  },
+  {
+    "file": "holdout_011.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-091",
+    "invoice_date": "2026-01-16",
+    "due_date": "2026-02-15",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Veridian Arch Studio",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Vinyl banner, 3m",
+        "quantity": 21.0,
+        "unit_price": 150.43,
+        "amount": 3159.03
+      },
+      {
+        "description": "Design consultation",
+        "quantity": 23.0,
+        "unit_price": 103.82,
+        "amount": 2387.86
+      },
+      {
+        "description": "Mounting and lamination",
+        "quantity": 17.0,
+        "unit_price": 37.83,
+        "amount": 643.11
+      },
+      {
+        "description": "Large-format poster printing",
+        "quantity": 6.0,
+        "unit_price": 25.83,
+        "amount": 154.98
+      },
+      {
+        "description": "Proof copies",
+        "quantity": 8.0,
+        "unit_price": 6.66,
+        "amount": 53.28
+      }
+    ],
+    "subtotal": 6398.26,
+    "tax_rate": 10.0,
+    "tax": 639.83,
+    "total": 7038.09,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Date of Issue:",
+        "billto": "Bill To:",
+        "client": "BILLED TO"
+      }
+    }
+  },
+  {
+    "file": "holdout_012.pdf",
+    "layout": "unseen",
+    "invoice_number": "FPS-2026-092",
+    "invoice_date": "2026-07-29",
+    "due_date": "2026-08-28",
+    "vendor_name": "Fennimore Print Studio",
+    "bill_to": "Harborlight Yoga",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "Mounting and lamination",
+        "quantity": 24.0,
+        "unit_price": 26.01,
+        "amount": 624.24
+      },
+      {
+        "description": "Proof copies",
+        "quantity": 1.0,
+        "unit_price": 7.95,
+        "amount": 7.95
+      },
+      {
+        "description": "Design consultation",
+        "quantity": 16.0,
+        "unit_price": 80.37,
+        "amount": 1285.92
+      }
+    ],
+    "subtotal": 1918.11,
+    "tax_rate": 10.0,
+    "tax": 191.81,
+    "total": 2109.92,
+    "has_arithmetic_error": false,
+    "error_note": "",
+    "extra": {
+      "labels": {
+        "no": "Inv. Number:",
+        "date": "Date of Issue:",
+        "billto": "Invoice To:",
+        "client": "CLIENT"
+      }
+    }
+  }
+]

@@ -1,0 +1,2939 @@
+[
+  {
+    "file": "invoice_001.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1007",
+      "invoice_date": "2026-03-17",
+      "due_date": "2026-03-31",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Quillon Legal Partners",
+      "currency": "USD",
+      "subtotal": 3677.21,
+      "tax": 303.37,
+      "total": 3980.58,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "A4 copy paper, 80gsm (box of 5 reams)",
+          "quantity": 7.0,
+          "unit_price": 31.96,
+          "amount": 223.72
+        },
+        {
+          "description": "Tri-fold brochures, full colour print run",
+          "quantity": 20.0,
+          "unit_price": 124.78,
+          "amount": 2495.6
+        },
+        {
+          "description": "Spiral notebooks",
+          "quantity": 7.0,
+          "unit_price": 4.86,
+          "amount": 34.02
+        },
+        {
+          "description": "Laminating pouches",
+          "quantity": 23.0,
+          "unit_price": 12.81,
+          "amount": 294.63
+        },
+        {
+          "description": "Envelopes C5 (pack of 250)",
+          "quantity": 8.0,
+          "unit_price": 17.59,
+          "amount": 140.72
+        },
+        {
+          "description": "Business cards, 500 pcs",
+          "quantity": 9.0,
+          "unit_price": 54.28,
+          "amount": 488.52
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.93,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice No:' next chunk",
+      "invoice_date": "label 'Invoice Date:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Invoice To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_002.pdf",
+    "status": "needs_review",
+    "overall_confidence": 0.5,
+    "data": {
+      "invoice_number": "CIS2600226",
+      "invoice_date": "2026-03-25",
+      "due_date": "2026-04-24",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Bluewren Tutoring Ltd",
+      "currency": "USD",
+      "subtotal": 9782.42,
+      "tax": 635.86,
+      "total": 10417.28,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "Managed endpoint support (per device)",
+          "quantity": 12.0,
+          "unit_price": 32.41,
+          "amount": 388.92
+        },
+        {
+          "description": "Cloud backup storage, 1 TB",
+          "quantity": 20.0,
+          "unit_price": 25.29,
+          "amount": 505.8
+        },
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 2.0,
+          "unit_price": 282.16,
+          "amount": 564.32
+        },
+        {
+          "description": "Firewall configuration and hardening review",
+          "quantity": 18.0,
+          "unit_price": 462.41,
+          "amount": 8323.38
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.5,
+      "tax": 0.5,
+      "total": 0.5,
+      "tax_rate": 0.5,
+      "line_items": 0.5
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'CLIENT' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [
+      "subtotal + tax = 10418.28 but total = 10417.28"
+    ],
+    "review_reasons": [
+      "arithmetic: subtotal + tax = 10418.28 but total = 10417.28"
+    ]
+  },
+  {
+    "file": "invoice_003.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0083",
+      "invoice_date": "2026-02-09",
+      "due_date": "2026-02-23",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Bluewren Tutoring Ltd",
+      "currency": "EUR",
+      "subtotal": 1295.67,
+      "tax": 246.18,
+      "total": 1541.85,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Freight forwarding, regional zone B",
+          "quantity": 4.0,
+          "unit_price": 252.63,
+          "amount": 1010.52
+        },
+        {
+          "description": "Pallet storage, per pallet / month",
+          "quantity": 15.0,
+          "unit_price": 16.09,
+          "amount": 241.35
+        },
+        {
+          "description": "Shrink wrapping",
+          "quantity": 12.0,
+          "unit_price": 3.65,
+          "amount": 43.8
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_004.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.88,
+    "data": {
+      "invoice_number": "MFL/712",
+      "invoice_date": "2026-04-02",
+      "due_date": null,
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Quillon Legal Partners",
+      "currency": "GBP",
+      "subtotal": 4757.1,
+      "tax": 951.42,
+      "total": 5708.52,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "Washroom supplies",
+          "quantity": 8.0,
+          "unit_price": 26.79,
+          "amount": 214.32
+        },
+        {
+          "description": "Window cleaning",
+          "quantity": 11.0,
+          "unit_price": 62.06,
+          "amount": 682.66
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 3.0,
+          "unit_price": 31.33,
+          "amount": 93.99
+        },
+        {
+          "description": "HVAC filter replacement",
+          "quantity": 19.0,
+          "unit_price": 130.11,
+          "amount": 2472.09
+        },
+        {
+          "description": "Office deep clean",
+          "quantity": 11.0,
+          "unit_price": 117.64,
+          "amount": 1294.04
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.9,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline -> due on receipt",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_005.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1035",
+      "invoice_date": "2026-03-17",
+      "due_date": "2026-04-16",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Oakhaven Property Mgmt",
+      "currency": "USD",
+      "subtotal": 3419.6,
+      "tax": 282.12,
+      "total": 3701.72,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "Tri-fold brochures, full colour print run",
+          "quantity": 12.0,
+          "unit_price": 159.48,
+          "amount": 1913.76
+        },
+        {
+          "description": "Business cards, 500 pcs",
+          "quantity": 5.0,
+          "unit_price": 45.29,
+          "amount": 226.45
+        },
+        {
+          "description": "Laminating pouches",
+          "quantity": 3.0,
+          "unit_price": 14.29,
+          "amount": 42.87
+        },
+        {
+          "description": "Spiral notebooks",
+          "quantity": 4.0,
+          "unit_price": 2.61,
+          "amount": 10.44
+        },
+        {
+          "description": "Envelopes C5 (pack of 250)",
+          "quantity": 6.0,
+          "unit_price": 20.34,
+          "amount": 122.04
+        },
+        {
+          "description": "Toner cartridge, black",
+          "quantity": 14.0,
+          "unit_price": 78.86,
+          "amount": 1104.04
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #:' next chunk",
+      "invoice_date": "label 'Date of Issue:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Invoice To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_006.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "CIS2600278",
+      "invoice_date": "2026-01-10",
+      "due_date": "2026-01-24",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Saltmarsh Brewing Co.",
+      "currency": "USD",
+      "subtotal": 7948.1,
+      "tax": 516.63,
+      "total": 8464.73,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "Microsoft-compatible license seat",
+          "quantity": 15.0,
+          "unit_price": 9.02,
+          "amount": 135.3
+        },
+        {
+          "description": "Cloud backup storage, 1 TB",
+          "quantity": 24.0,
+          "unit_price": 37.52,
+          "amount": 900.48
+        },
+        {
+          "description": "Managed endpoint support (per device)",
+          "quantity": 9.0,
+          "unit_price": 34.52,
+          "amount": 310.68
+        },
+        {
+          "description": "On-site engineer, hourly",
+          "quantity": 2.5,
+          "unit_price": 112.92,
+          "amount": 282.3
+        },
+        {
+          "description": "Firewall configuration and hardening review",
+          "quantity": 4.0,
+          "unit_price": 835.26,
+          "amount": 3341.04
+        },
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 10.0,
+          "unit_price": 297.83,
+          "amount": 2978.3
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'CLIENT' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_007.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0127",
+      "invoice_date": "2026-10-08",
+      "due_date": "2026-10-22",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Oakhaven Property Mgmt",
+      "currency": "EUR",
+      "subtotal": 3424.91,
+      "tax": 650.73,
+      "total": 4075.64,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Freight forwarding, regional zone B",
+          "quantity": 10.0,
+          "unit_price": 214.65,
+          "amount": 2146.5
+        },
+        {
+          "description": "Shrink wrapping",
+          "quantity": 8.0,
+          "unit_price": 6.51,
+          "amount": 52.08
+        },
+        {
+          "description": "Pallet storage, per pallet / month",
+          "quantity": 3.0,
+          "unit_price": 11.69,
+          "amount": 35.07
+        },
+        {
+          "description": "Customs documentation handling fee",
+          "quantity": 16.0,
+          "unit_price": 71.72,
+          "amount": 1147.52
+        },
+        {
+          "description": "Pick & pack service",
+          "quantity": 18.0,
+          "unit_price": 2.43,
+          "amount": 43.74
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_008.pdf",
+    "status": "needs_review",
+    "overall_confidence": 0.5,
+    "data": {
+      "invoice_number": "MFL/724",
+      "invoice_date": "2026-08-09",
+      "due_date": "2026-09-08",
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Lumora Home Goods",
+      "currency": "GBP",
+      "subtotal": 2281.08,
+      "tax": 456.22,
+      "total": 2736.3,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "Washroom supplies",
+          "quantity": 21.0,
+          "unit_price": 18.72,
+          "amount": 393.12
+        },
+        {
+          "description": "HVAC filter replacement",
+          "quantity": 17.0,
+          "unit_price": 96.12,
+          "amount": 1634.04
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 8.0,
+          "unit_price": 31.74,
+          "amount": 253.92
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.5,
+      "tax": 0.5,
+      "total": 0.5,
+      "tax_rate": 0.5,
+      "line_items": 0.5
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [
+      "subtotal + tax = 2737.30 but total = 2736.30"
+    ],
+    "review_reasons": [
+      "arithmetic: subtotal + tax = 2737.30 but total = 2736.30"
+    ]
+  },
+  {
+    "file": "invoice_009.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1063",
+      "invoice_date": "2026-02-04",
+      "due_date": "2026-03-06",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Northgate Veterinary Clinic",
+      "currency": "USD",
+      "subtotal": 560.85,
+      "tax": 46.27,
+      "total": 607.12,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "A4 copy paper, 80gsm (box of 5 reams)",
+          "quantity": 3.0,
+          "unit_price": 36.74,
+          "amount": 110.22
+        },
+        {
+          "description": "Business cards, 500 pcs",
+          "quantity": 9.0,
+          "unit_price": 50.07,
+          "amount": 450.63
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.93,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice No:' next chunk",
+      "invoice_date": "label 'Invoice Date:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Invoice To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_010.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "CIS2600330",
+      "invoice_date": "2026-08-01",
+      "due_date": "2026-08-31",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Harborlight Yoga",
+      "currency": "USD",
+      "subtotal": 4816.5,
+      "tax": 313.07,
+      "total": 5129.57,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "Managed endpoint support (per device)",
+          "quantity": 12.0,
+          "unit_price": 25.2,
+          "amount": 302.4
+        },
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 15.0,
+          "unit_price": 300.94,
+          "amount": 4514.1
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'CLIENT' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_011.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0171",
+      "invoice_date": "2026-03-01",
+      "due_date": "2026-03-31",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Pinecrest Dental Group",
+      "currency": "EUR",
+      "subtotal": 124.51,
+      "tax": 23.66,
+      "total": 148.17,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Pick & pack service",
+          "quantity": 14.0,
+          "unit_price": 1.49,
+          "amount": 20.86
+        },
+        {
+          "description": "Shrink wrapping",
+          "quantity": 15.0,
+          "unit_price": 4.0,
+          "amount": 60.0
+        },
+        {
+          "description": "Pallet storage, per pallet / month",
+          "quantity": 3.0,
+          "unit_price": 14.55,
+          "amount": 43.65
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_012.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.88,
+    "data": {
+      "invoice_number": "MFL/736",
+      "invoice_date": "2026-05-06",
+      "due_date": "2026-06-05",
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Veridian Arch Studio",
+      "currency": "GBP",
+      "subtotal": 4687.24,
+      "tax": 937.45,
+      "total": 5624.69,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "Window cleaning",
+          "quantity": 1.0,
+          "unit_price": 94.19,
+          "amount": 94.19
+        },
+        {
+          "description": "HVAC filter replacement",
+          "quantity": 9.0,
+          "unit_price": 134.12,
+          "amount": 1207.08
+        },
+        {
+          "description": "Office deep clean",
+          "quantity": 15.0,
+          "unit_price": 127.08,
+          "amount": 1906.2
+        },
+        {
+          "description": "Washroom supplies",
+          "quantity": 23.0,
+          "unit_price": 29.23,
+          "amount": 672.29
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 18.0,
+          "unit_price": 44.86,
+          "amount": 807.48
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_013.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1091",
+      "invoice_date": "2026-02-03",
+      "due_date": "2026-02-17",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Bluewren Tutoring Ltd",
+      "currency": "USD",
+      "subtotal": 3212.17,
+      "tax": 265.0,
+      "total": 3477.17,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "A4 copy paper, 80gsm (box of 5 reams)",
+          "quantity": 17.0,
+          "unit_price": 43.63,
+          "amount": 741.71
+        },
+        {
+          "description": "Laminating pouches",
+          "quantity": 17.0,
+          "unit_price": 10.1,
+          "amount": 171.7
+        },
+        {
+          "description": "Tri-fold brochures, full colour print run",
+          "quantity": 17.0,
+          "unit_price": 134.42,
+          "amount": 2285.14
+        },
+        {
+          "description": "Spiral notebooks",
+          "quantity": 6.0,
+          "unit_price": 2.27,
+          "amount": 13.62
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.93,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice No:' next chunk",
+      "invoice_date": "label 'Invoice Date:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Invoice To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_014.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "CIS2600382",
+      "invoice_date": "2026-05-11",
+      "due_date": "2026-05-25",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Pinecrest Dental Group",
+      "currency": "USD",
+      "subtotal": 4341.95,
+      "tax": 282.23,
+      "total": 4624.18,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "Managed endpoint support (per device)",
+          "quantity": 8.0,
+          "unit_price": 22.52,
+          "amount": 180.16
+        },
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 5.0,
+          "unit_price": 274.04,
+          "amount": 1370.2
+        },
+        {
+          "description": "Microsoft-compatible license seat",
+          "quantity": 10.0,
+          "unit_price": 11.74,
+          "amount": 117.4
+        },
+        {
+          "description": "On-site engineer, hourly",
+          "quantity": 1.5,
+          "unit_price": 85.51,
+          "amount": 128.27
+        },
+        {
+          "description": "Cloud backup storage, 1 TB",
+          "quantity": 20.0,
+          "unit_price": 39.97,
+          "amount": 799.4
+        },
+        {
+          "description": "Firewall configuration and hardening review",
+          "quantity": 4.0,
+          "unit_price": 436.63,
+          "amount": 1746.52
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'CLIENT' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_015.pdf",
+    "status": "needs_review",
+    "overall_confidence": 0.5,
+    "data": {
+      "invoice_number": "RE/2026/0215",
+      "invoice_date": "2026-05-10",
+      "due_date": "2026-06-09",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Pinecrest Dental Group",
+      "currency": "EUR",
+      "subtotal": 9085.86,
+      "tax": 1898.94,
+      "total": 10984.8,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Pick & pack service",
+          "quantity": 20.0,
+          "unit_price": 2.77,
+          "amount": 55.4
+        },
+        {
+          "description": "Shrink wrapping",
+          "quantity": 21.0,
+          "unit_price": 5.12,
+          "amount": 107.52
+        },
+        {
+          "description": "Freight forwarding, regional zone B",
+          "quantity": 22.0,
+          "unit_price": 370.62,
+          "amount": 8153.64
+        },
+        {
+          "description": "Customs documentation handling fee",
+          "quantity": 10.0,
+          "unit_price": 76.93,
+          "amount": 769.3
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.5,
+      "tax": 0.5,
+      "total": 0.5,
+      "tax_rate": 0.5,
+      "line_items": 0.5
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [
+      "tax 1898.94 != subtotal x 19.0% = 1726.31"
+    ],
+    "review_reasons": [
+      "arithmetic: tax 1898.94 != subtotal x 19.0% = 1726.31"
+    ]
+  },
+  {
+    "file": "invoice_016.pdf",
+    "status": "needs_review",
+    "overall_confidence": 0.5,
+    "data": {
+      "invoice_number": "MFL/748",
+      "invoice_date": "2026-10-15",
+      "due_date": null,
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Oakhaven Property Mgmt",
+      "currency": "GBP",
+      "subtotal": 4209.98,
+      "tax": 842.0,
+      "total": 5061.98,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "Window cleaning",
+          "quantity": 9.0,
+          "unit_price": 89.79,
+          "amount": 808.11
+        },
+        {
+          "description": "Washroom supplies",
+          "quantity": 2.0,
+          "unit_price": 13.66,
+          "amount": 27.32
+        },
+        {
+          "description": "Office deep clean",
+          "quantity": 14.0,
+          "unit_price": 197.82,
+          "amount": 2769.48
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 2.0,
+          "unit_price": 25.11,
+          "amount": 50.22
+        },
+        {
+          "description": "HVAC filter replacement",
+          "quantity": 5.0,
+          "unit_price": 110.97,
+          "amount": 554.85
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.9,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.5,
+      "tax": 0.5,
+      "total": 0.5,
+      "tax_rate": 0.5,
+      "line_items": 0.5
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline -> due on receipt",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [
+      "subtotal + tax = 5051.98 but total = 5061.98"
+    ],
+    "review_reasons": [
+      "arithmetic: subtotal + tax = 5051.98 but total = 5061.98"
+    ]
+  },
+  {
+    "file": "invoice_017.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1119",
+      "invoice_date": "2026-02-12",
+      "due_date": "2026-03-14",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Saltmarsh Brewing Co.",
+      "currency": "USD",
+      "subtotal": 3501.43,
+      "tax": 288.87,
+      "total": 3790.3,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "A4 copy paper, 80gsm (box of 5 reams)",
+          "quantity": 2.0,
+          "unit_price": 33.24,
+          "amount": 66.48
+        },
+        {
+          "description": "Business cards, 500 pcs",
+          "quantity": 2.0,
+          "unit_price": 56.97,
+          "amount": 113.94
+        },
+        {
+          "description": "Tri-fold brochures, full colour print run",
+          "quantity": 7.0,
+          "unit_price": 242.77,
+          "amount": 1699.39
+        },
+        {
+          "description": "Toner cartridge, black",
+          "quantity": 22.0,
+          "unit_price": 59.11,
+          "amount": 1300.42
+        },
+        {
+          "description": "Spiral notebooks",
+          "quantity": 18.0,
+          "unit_price": 5.54,
+          "amount": 99.72
+        },
+        {
+          "description": "Laminating pouches",
+          "quantity": 14.0,
+          "unit_price": 15.82,
+          "amount": 221.48
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.86,
+      "invoice_date": 0.93,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.93,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Inv. Number:' next chunk",
+      "invoice_date": "label 'Invoice Date:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Bill To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_018.pdf",
+    "status": "needs_review",
+    "overall_confidence": 0.5,
+    "data": {
+      "invoice_number": "CIS2600434",
+      "invoice_date": "2026-08-04",
+      "due_date": "2026-08-18",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Northgate Veterinary Clinic",
+      "currency": "USD",
+      "subtotal": 5392.95,
+      "tax": 350.54,
+      "total": 5743.49,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "Cloud backup storage, 1 TB",
+          "quantity": 22.0,
+          "unit_price": 37.28,
+          "amount": 825.16
+        },
+        {
+          "description": "Microsoft-compatible license seat",
+          "quantity": 8.0,
+          "unit_price": 10.6,
+          "amount": 84.8
+        },
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 23.0,
+          "unit_price": 195.13,
+          "amount": 4487.99
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.93,
+      "currency": 0.97,
+      "subtotal": 0.5,
+      "tax": 0.5,
+      "total": 0.5,
+      "tax_rate": 0.5,
+      "line_items": 0.5
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'BILLED TO' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [
+      "line 1: qty x unit = 820.16 but amount = 825.16",
+      "line items sum to 5397.95 but subtotal = 5392.95"
+    ],
+    "review_reasons": [
+      "arithmetic: line 1: qty x unit = 820.16 but amount = 825.16; line items sum to 5397.95 but subtotal = 5392.95"
+    ]
+  },
+  {
+    "file": "invoice_019.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0259",
+      "invoice_date": "2026-06-10",
+      "due_date": "2026-07-10",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Pinecrest Dental Group",
+      "currency": "EUR",
+      "subtotal": 193.38,
+      "tax": 36.74,
+      "total": 230.12,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Pallet storage, per pallet / month",
+          "quantity": 11.0,
+          "unit_price": 13.23,
+          "amount": 145.53
+        },
+        {
+          "description": "Pick & pack service",
+          "quantity": 3.0,
+          "unit_price": 2.75,
+          "amount": 8.25
+        },
+        {
+          "description": "Shrink wrapping",
+          "quantity": 9.0,
+          "unit_price": 4.4,
+          "amount": 39.6
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_020.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.88,
+    "data": {
+      "invoice_number": "MFL/760",
+      "invoice_date": "2026-05-18",
+      "due_date": "2026-06-17",
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Harborlight Yoga",
+      "currency": "GBP",
+      "subtotal": 3833.42,
+      "tax": 766.68,
+      "total": 4600.1,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "Office deep clean",
+          "quantity": 12.0,
+          "unit_price": 184.71,
+          "amount": 2216.52
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 11.0,
+          "unit_price": 38.09,
+          "amount": 418.99
+        },
+        {
+          "description": "Washroom supplies",
+          "quantity": 17.0,
+          "unit_price": 14.08,
+          "amount": 239.36
+        },
+        {
+          "description": "Window cleaning",
+          "quantity": 19.0,
+          "unit_price": 50.45,
+          "amount": 958.55
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_021.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1147",
+      "invoice_date": "2026-08-13",
+      "due_date": "2026-08-27",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Tessaly Bakery",
+      "currency": "USD",
+      "subtotal": 4380.79,
+      "tax": 361.42,
+      "total": 4742.21,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "Tri-fold brochures, full colour print run",
+          "quantity": 17.0,
+          "unit_price": 175.67,
+          "amount": 2986.39
+        },
+        {
+          "description": "Business cards, 500 pcs",
+          "quantity": 14.0,
+          "unit_price": 39.79,
+          "amount": 557.06
+        },
+        {
+          "description": "A4 copy paper, 80gsm (box of 5 reams)",
+          "quantity": 23.0,
+          "unit_price": 33.03,
+          "amount": 759.69
+        },
+        {
+          "description": "Envelopes C5 (pack of 250)",
+          "quantity": 5.0,
+          "unit_price": 15.53,
+          "amount": 77.65
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.86,
+      "invoice_date": 0.86,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.93,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Inv. Number:' next chunk",
+      "invoice_date": "label 'Date of Issue:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Bill To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_022.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "CIS2600486",
+      "invoice_date": "2026-10-12",
+      "due_date": "2026-10-26",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Oakhaven Property Mgmt",
+      "currency": "USD",
+      "subtotal": 6270.51,
+      "tax": 407.58,
+      "total": 6678.09,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "Microsoft-compatible license seat",
+          "quantity": 20.0,
+          "unit_price": 12.93,
+          "amount": 258.6
+        },
+        {
+          "description": "On-site engineer, hourly",
+          "quantity": 7.5,
+          "unit_price": 109.3,
+          "amount": 819.75
+        },
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 22.0,
+          "unit_price": 209.92,
+          "amount": 4618.24
+        },
+        {
+          "description": "Cloud backup storage, 1 TB",
+          "quantity": 16.0,
+          "unit_price": 35.87,
+          "amount": 573.92
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'CLIENT' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_023.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0303",
+      "invoice_date": "2026-06-25",
+      "due_date": "2026-07-09",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Tessaly Bakery",
+      "currency": "EUR",
+      "subtotal": 1161.11,
+      "tax": 220.61,
+      "total": 1381.72,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Freight forwarding, regional zone B",
+          "quantity": 5.0,
+          "unit_price": 156.59,
+          "amount": 782.95
+        },
+        {
+          "description": "Pick & pack service",
+          "quantity": 8.0,
+          "unit_price": 2.77,
+          "amount": 22.16
+        },
+        {
+          "description": "Pallet storage, per pallet / month",
+          "quantity": 20.0,
+          "unit_price": 17.8,
+          "amount": 356.0
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_024.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.88,
+    "data": {
+      "invoice_number": "MFL/772",
+      "invoice_date": "2026-09-15",
+      "due_date": null,
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Saltmarsh Brewing Co.",
+      "currency": "GBP",
+      "subtotal": 3236.08,
+      "tax": 647.22,
+      "total": 3883.3,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "Office deep clean",
+          "quantity": 8.0,
+          "unit_price": 112.87,
+          "amount": 902.96
+        },
+        {
+          "description": "HVAC filter replacement",
+          "quantity": 23.0,
+          "unit_price": 101.44,
+          "amount": 2333.12
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.9,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline -> due on receipt",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_025.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1175",
+      "invoice_date": "2026-08-30",
+      "due_date": "2026-09-29",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Northgate Veterinary Clinic",
+      "currency": "USD",
+      "subtotal": 5405.62,
+      "tax": 445.96,
+      "total": 5851.58,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "Tri-fold brochures, full colour print run",
+          "quantity": 15.0,
+          "unit_price": 281.5,
+          "amount": 4222.5
+        },
+        {
+          "description": "Envelopes C5 (pack of 250)",
+          "quantity": 24.0,
+          "unit_price": 20.89,
+          "amount": 501.36
+        },
+        {
+          "description": "Laminating pouches",
+          "quantity": 15.0,
+          "unit_price": 10.81,
+          "amount": 162.15
+        },
+        {
+          "description": "Spiral notebooks",
+          "quantity": 8.0,
+          "unit_price": 5.36,
+          "amount": 42.88
+        },
+        {
+          "description": "Business cards, 500 pcs",
+          "quantity": 9.0,
+          "unit_price": 52.97,
+          "amount": 476.73
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.86,
+      "invoice_date": 0.86,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.93,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Inv. Number:' next chunk",
+      "invoice_date": "label 'Date of Issue:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Bill To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_026.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "CIS2600538",
+      "invoice_date": "2026-02-13",
+      "due_date": "2026-03-15",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Harborlight Yoga",
+      "currency": "USD",
+      "subtotal": 11250.99,
+      "tax": 731.31,
+      "total": 11982.3,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "Microsoft-compatible license seat",
+          "quantity": 18.0,
+          "unit_price": 9.48,
+          "amount": 170.64
+        },
+        {
+          "description": "Cloud backup storage, 1 TB",
+          "quantity": 5.0,
+          "unit_price": 24.63,
+          "amount": 123.15
+        },
+        {
+          "description": "Firewall configuration and hardening review",
+          "quantity": 23.0,
+          "unit_price": 476.4,
+          "amount": 10957.2
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'CLIENT' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_027.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0347",
+      "invoice_date": "2026-10-09",
+      "due_date": "2026-11-23",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Quillon Legal Partners",
+      "currency": "EUR",
+      "subtotal": 5893.97,
+      "tax": 1119.85,
+      "total": 7013.82,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Pallet storage, per pallet / month",
+          "quantity": 19.0,
+          "unit_price": 14.04,
+          "amount": 266.76
+        },
+        {
+          "description": "Pick & pack service",
+          "quantity": 1.0,
+          "unit_price": 2.71,
+          "amount": 2.71
+        },
+        {
+          "description": "Shrink wrapping",
+          "quantity": 10.0,
+          "unit_price": 6.01,
+          "amount": 60.1
+        },
+        {
+          "description": "Freight forwarding, regional zone B",
+          "quantity": 14.0,
+          "unit_price": 295.32,
+          "amount": 4134.48
+        },
+        {
+          "description": "Customs documentation handling fee",
+          "quantity": 24.0,
+          "unit_price": 59.58,
+          "amount": 1429.92
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_028.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.88,
+    "data": {
+      "invoice_number": "MFL/784",
+      "invoice_date": "2026-08-16",
+      "due_date": null,
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Tessaly Bakery",
+      "currency": "GBP",
+      "subtotal": 6625.69,
+      "tax": 1325.14,
+      "total": 7950.83,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "HVAC filter replacement",
+          "quantity": 20.0,
+          "unit_price": 102.73,
+          "amount": 2054.6
+        },
+        {
+          "description": "Window cleaning",
+          "quantity": 13.0,
+          "unit_price": 72.55,
+          "amount": 943.15
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 22.0,
+          "unit_price": 25.81,
+          "amount": 567.82
+        },
+        {
+          "description": "Office deep clean",
+          "quantity": 21.0,
+          "unit_price": 145.72,
+          "amount": 3060.12
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.9,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline -> due on receipt",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_029.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1203",
+      "invoice_date": "2026-06-21",
+      "due_date": "2026-07-21",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Veridian Arch Studio",
+      "currency": "USD",
+      "subtotal": 1129.7,
+      "tax": 93.2,
+      "total": 1222.9,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "Business cards, 500 pcs",
+          "quantity": 9.0,
+          "unit_price": 55.05,
+          "amount": 495.45
+        },
+        {
+          "description": "Laminating pouches",
+          "quantity": 16.0,
+          "unit_price": 9.14,
+          "amount": 146.24
+        },
+        {
+          "description": "Spiral notebooks",
+          "quantity": 18.0,
+          "unit_price": 2.21,
+          "amount": 39.78
+        },
+        {
+          "description": "Envelopes C5 (pack of 250)",
+          "quantity": 12.0,
+          "unit_price": 15.79,
+          "amount": 189.48
+        },
+        {
+          "description": "Toner cartridge, black",
+          "quantity": 3.0,
+          "unit_price": 86.25,
+          "amount": 258.75
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.86,
+      "invoice_date": 0.93,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.93,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Inv. Number:' next chunk",
+      "invoice_date": "label 'Invoice Date:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Bill To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_030.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "CIS2600590",
+      "invoice_date": "2026-01-15",
+      "due_date": "2026-02-14",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Pinecrest Dental Group",
+      "currency": "USD",
+      "subtotal": 4830.54,
+      "tax": 313.99,
+      "total": 5144.53,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "On-site engineer, hourly",
+          "quantity": 3.0,
+          "unit_price": 137.13,
+          "amount": 411.39
+        },
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 15.0,
+          "unit_price": 277.93,
+          "amount": 4168.95
+        },
+        {
+          "description": "Managed endpoint support (per device)",
+          "quantity": 12.0,
+          "unit_price": 20.85,
+          "amount": 250.2
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'CLIENT' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_031.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0391",
+      "invoice_date": "2026-10-28",
+      "due_date": "2026-11-11",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Harborlight Yoga",
+      "currency": "EUR",
+      "subtotal": 672.01,
+      "tax": 127.68,
+      "total": 799.69,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Customs documentation handling fee",
+          "quantity": 3.0,
+          "unit_price": 61.64,
+          "amount": 184.92
+        },
+        {
+          "description": "Shrink wrapping",
+          "quantity": 21.0,
+          "unit_price": 3.97,
+          "amount": 83.37
+        },
+        {
+          "description": "Pick & pack service",
+          "quantity": 23.0,
+          "unit_price": 2.44,
+          "amount": 56.12
+        },
+        {
+          "description": "Pallet storage, per pallet / month",
+          "quantity": 22.0,
+          "unit_price": 15.8,
+          "amount": 347.6
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_032.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.88,
+    "data": {
+      "invoice_number": "MFL/796",
+      "invoice_date": "2026-02-09",
+      "due_date": null,
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Pinecrest Dental Group",
+      "currency": "GBP",
+      "subtotal": 4963.68,
+      "tax": 992.74,
+      "total": 5956.42,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "HVAC filter replacement",
+          "quantity": 23.0,
+          "unit_price": 72.24,
+          "amount": 1661.52
+        },
+        {
+          "description": "Office deep clean",
+          "quantity": 6.0,
+          "unit_price": 185.39,
+          "amount": 1112.34
+        },
+        {
+          "description": "Window cleaning",
+          "quantity": 21.0,
+          "unit_price": 54.85,
+          "amount": 1151.85
+        },
+        {
+          "description": "Washroom supplies",
+          "quantity": 18.0,
+          "unit_price": 25.94,
+          "amount": 466.92
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 15.0,
+          "unit_price": 38.07,
+          "amount": 571.05
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.9,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline -> due on receipt",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_033.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "BFP-2026-1231",
+      "invoice_date": "2026-05-27",
+      "due_date": "2026-07-11",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Quillon Legal Partners",
+      "currency": "USD",
+      "subtotal": 1976.84,
+      "tax": 163.09,
+      "total": 2139.93,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "Laminating pouches",
+          "quantity": 20.0,
+          "unit_price": 13.68,
+          "amount": 273.6
+        },
+        {
+          "description": "Spiral notebooks",
+          "quantity": 11.0,
+          "unit_price": 2.11,
+          "amount": 23.21
+        },
+        {
+          "description": "Tri-fold brochures, full colour print run",
+          "quantity": 11.0,
+          "unit_price": 152.73,
+          "amount": 1680.03
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice No:' next chunk",
+      "invoice_date": "label 'Date of Issue:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Invoice To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_034.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "CIS2600642",
+      "invoice_date": "2026-05-26",
+      "due_date": "2026-06-09",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Tessaly Bakery",
+      "currency": "USD",
+      "subtotal": 7993.35,
+      "tax": 519.57,
+      "total": 8512.92,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "On-site engineer, hourly",
+          "quantity": 3.0,
+          "unit_price": 126.7,
+          "amount": 380.1
+        },
+        {
+          "description": "Managed endpoint support (per device)",
+          "quantity": 23.0,
+          "unit_price": 26.09,
+          "amount": 600.07
+        },
+        {
+          "description": "Cloud backup storage, 1 TB",
+          "quantity": 23.0,
+          "unit_price": 29.82,
+          "amount": 685.86
+        },
+        {
+          "description": "Microsoft-compatible license seat",
+          "quantity": 1.0,
+          "unit_price": 9.56,
+          "amount": 9.56
+        },
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 8.0,
+          "unit_price": 236.62,
+          "amount": 1892.96
+        },
+        {
+          "description": "Firewall configuration and hardening review",
+          "quantity": 8.0,
+          "unit_price": 553.1,
+          "amount": 4424.8
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'CLIENT' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_035.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0435",
+      "invoice_date": "2026-10-13",
+      "due_date": "2026-11-12",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Pinecrest Dental Group",
+      "currency": "EUR",
+      "subtotal": 2720.27,
+      "tax": 516.85,
+      "total": 3237.12,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Shrink wrapping",
+          "quantity": 8.0,
+          "unit_price": 3.48,
+          "amount": 27.84
+        },
+        {
+          "description": "Freight forwarding, regional zone B",
+          "quantity": 7.0,
+          "unit_price": 235.2,
+          "amount": 1646.4
+        },
+        {
+          "description": "Pick & pack service",
+          "quantity": 24.0,
+          "unit_price": 2.06,
+          "amount": 49.44
+        },
+        {
+          "description": "Customs documentation handling fee",
+          "quantity": 23.0,
+          "unit_price": 43.33,
+          "amount": 996.59
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_036.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.88,
+    "data": {
+      "invoice_number": "MFL/808",
+      "invoice_date": "2026-04-14",
+      "due_date": null,
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Bluewren Tutoring Ltd",
+      "currency": "GBP",
+      "subtotal": 1298.04,
+      "tax": 259.61,
+      "total": 1557.65,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "Washroom supplies",
+          "quantity": 18.0,
+          "unit_price": 14.28,
+          "amount": 257.04
+        },
+        {
+          "description": "Office deep clean",
+          "quantity": 2.0,
+          "unit_price": 216.66,
+          "amount": 433.32
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 18.0,
+          "unit_price": 33.76,
+          "amount": 607.68
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.9,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline -> due on receipt",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_037.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.93,
+    "data": {
+      "invoice_number": "BFP-2026-1259",
+      "invoice_date": "2026-05-30",
+      "due_date": "2026-07-14",
+      "vendor_name": "Brightfern Paper & Print",
+      "bill_to": "Oakhaven Property Mgmt",
+      "currency": "USD",
+      "subtotal": 2365.73,
+      "tax": 195.17,
+      "total": 2560.9,
+      "tax_rate": 8.25,
+      "line_items": [
+        {
+          "description": "Spiral notebooks",
+          "quantity": 16.0,
+          "unit_price": 2.46,
+          "amount": 39.36
+        },
+        {
+          "description": "Business cards, 500 pcs",
+          "quantity": 3.0,
+          "unit_price": 42.02,
+          "amount": 126.06
+        },
+        {
+          "description": "Toner cartridge, black",
+          "quantity": 3.0,
+          "unit_price": 78.08,
+          "amount": 234.24
+        },
+        {
+          "description": "A4 copy paper, 80gsm (box of 5 reams)",
+          "quantity": 22.0,
+          "unit_price": 28.91,
+          "amount": 636.02
+        },
+        {
+          "description": "Tri-fold brochures, full colour print run",
+          "quantity": 5.0,
+          "unit_price": 266.01,
+          "amount": 1330.05
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.93,
+      "due_date": 0.93,
+      "vendor_name": 0.97,
+      "bill_to": 0.93,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #:' next chunk",
+      "invoice_date": "label 'Invoice Date:' next chunk",
+      "due_date": "label 'Due Date:' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Bill To:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Sales Tax (8.25%)'",
+      "total": "label 'Total Due (USD)'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_038.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "CIS2600694",
+      "invoice_date": "2026-08-06",
+      "due_date": "2026-09-05",
+      "vendor_name": "Calderwick IT Services",
+      "bill_to": "Tessaly Bakery",
+      "currency": "USD",
+      "subtotal": 9898.68,
+      "tax": 643.41,
+      "total": 10542.09,
+      "tax_rate": 6.5,
+      "line_items": [
+        {
+          "description": "Network switch, 24-port",
+          "quantity": 19.0,
+          "unit_price": 266.94,
+          "amount": 5071.86
+        },
+        {
+          "description": "Cloud backup storage, 1 TB",
+          "quantity": 20.0,
+          "unit_price": 39.2,
+          "amount": 784.0
+        },
+        {
+          "description": "Firewall configuration and hardening review",
+          "quantity": 4.0,
+          "unit_price": 873.8,
+          "amount": 3495.2
+        },
+        {
+          "description": "On-site engineer, hourly",
+          "quantity": 2.5,
+          "unit_price": 119.4,
+          "amount": 298.5
+        },
+        {
+          "description": "Microsoft-compatible license seat",
+          "quantity": 9.0,
+          "unit_price": 12.96,
+          "amount": 116.64
+        },
+        {
+          "description": "Managed endpoint support (per device)",
+          "quantity": 6.0,
+          "unit_price": 22.08,
+          "amount": 132.48
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.93,
+      "invoice_date": 0.86,
+      "due_date": 0.86,
+      "vendor_name": 0.97,
+      "bill_to": 0.93,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice #' next chunk",
+      "invoice_date": "label 'Issued' next chunk",
+      "due_date": "label 'Due' next chunk",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'BILLED TO' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Subtotal'",
+      "tax": "label 'Tax 6.5%'",
+      "total": "label 'Amount Due'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 6"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_039.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.86,
+    "data": {
+      "invoice_number": "RE/2026/0479",
+      "invoice_date": "2026-08-23",
+      "due_date": "2026-10-07",
+      "vendor_name": "Ostrava Lagerhaus Logistik GmbH",
+      "bill_to": "Saltmarsh Brewing Co.",
+      "currency": "EUR",
+      "subtotal": 6967.53,
+      "tax": 1323.83,
+      "total": 8291.36,
+      "tax_rate": 19.0,
+      "line_items": [
+        {
+          "description": "Pallet storage, per pallet / month",
+          "quantity": 23.0,
+          "unit_price": 17.88,
+          "amount": 411.24
+        },
+        {
+          "description": "Pick & pack service",
+          "quantity": 3.0,
+          "unit_price": 2.3,
+          "amount": 6.9
+        },
+        {
+          "description": "Shrink wrapping",
+          "quantity": 9.0,
+          "unit_price": 6.15,
+          "amount": 55.35
+        },
+        {
+          "description": "Freight forwarding, regional zone B",
+          "quantity": 21.0,
+          "unit_price": 309.24,
+          "amount": 6494.04
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.95,
+      "invoice_date": 0.88,
+      "due_date": 0.88,
+      "vendor_name": 0.97,
+      "bill_to": 0.86,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Invoice Number:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Payment due:' inline",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Customer:' below (col 0)",
+      "currency": "ISO code",
+      "subtotal": "label 'Net amount'",
+      "tax": "label 'VAT 19%'",
+      "total": "label 'Gross total EUR'",
+      "tax_rate": "percent in tax label",
+      "line_items": "table under header line 10"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  },
+  {
+    "file": "invoice_040.pdf",
+    "status": "auto_approved",
+    "overall_confidence": 0.88,
+    "data": {
+      "invoice_number": "MFL/820",
+      "invoice_date": "2026-05-21",
+      "due_date": null,
+      "vendor_name": "Mapleton Facilities Ltd",
+      "bill_to": "Tessaly Bakery",
+      "currency": "GBP",
+      "subtotal": 1149.43,
+      "tax": 229.89,
+      "total": 1379.32,
+      "tax_rate": 20.0,
+      "line_items": [
+        {
+          "description": "Washroom supplies",
+          "quantity": 4.0,
+          "unit_price": 20.44,
+          "amount": 81.76
+        },
+        {
+          "description": "Waste collection (weekly)",
+          "quantity": 10.0,
+          "unit_price": 45.99,
+          "amount": 459.9
+        },
+        {
+          "description": "Window cleaning",
+          "quantity": 9.0,
+          "unit_price": 67.53,
+          "amount": 607.77
+        }
+      ]
+    },
+    "confidence": {
+      "invoice_number": 0.88,
+      "invoice_date": 0.88,
+      "due_date": 0.9,
+      "vendor_name": 0.97,
+      "bill_to": 0.88,
+      "currency": 0.97,
+      "subtotal": 0.98,
+      "tax": 0.98,
+      "total": 0.98,
+      "tax_rate": 0.98,
+      "line_items": 0.98
+    },
+    "extraction_method": {
+      "invoice_number": "label 'Ref:' inline",
+      "invoice_date": "label 'Date:' inline",
+      "due_date": "label 'Due:' inline -> due on receipt",
+      "vendor_name": "letterhead matched master (1.00)",
+      "bill_to": "label 'Sold to:' inline",
+      "currency": "ISO code",
+      "subtotal": "label 'Sub-total ..........'",
+      "tax": "label 'VAT @ 20% ..........'",
+      "total": "label 'TOTAL ..............'",
+      "tax_rate": "percent in tax label",
+      "line_items": "receipt pattern 'q x desc @ p = a'"
+    },
+    "schema_errors": [],
+    "arithmetic_issues": [],
+    "review_reasons": []
+  }
+]
